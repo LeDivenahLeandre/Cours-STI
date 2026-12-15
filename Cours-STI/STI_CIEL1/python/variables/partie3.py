@@ -10,7 +10,7 @@ capteur_b = 24.7
 #capteur_b = echangeur
 
 
-#Echangement de valeurs traditionnel :
+#Echangement de valeurs pythonique :
 
 capteur_a, capteur_b = capteur_b, capteur_a
 
