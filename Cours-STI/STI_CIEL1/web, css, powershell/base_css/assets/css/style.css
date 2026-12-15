@@ -1,0 +1,21 @@
+.orange{
+    background-color:orange;
+}
+
+.blue{
+    background-color: blue;
+}
+
+.yellow{
+    background-color: yellow;
+}
+
+.margin-inline{
+    padding: 40px;
+    background-color: yellow;
+}
+
+.margin-outline{
+    margin : 40px;
+    background-color:yellow;
+}

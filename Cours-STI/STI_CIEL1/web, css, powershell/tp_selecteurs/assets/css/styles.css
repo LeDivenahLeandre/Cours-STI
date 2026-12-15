@@ -1,0 +1,26 @@
+@import url('https://fonts.googleapis.com/css2?family=Coming+Soon&family=League+Spartan:wght@100..900&display=swap');
+
+p span span {
+    color: pink;
+}
+
+body {
+    font-family: "Coming Soon", cursive;
+}
+
+ol>li:first-child{
+  color: blue;
+}
+
+ol>li:last-child{
+  color: grey;
+}
+
+ol>li:first-child>ul>li:nth-child(3){
+    color: green;
+}
+
+
+ol>li:first-child>ul>li:nth-child(-n+2){
+    color: red;
+}
