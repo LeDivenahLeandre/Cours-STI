@@ -15,12 +15,15 @@ ask_temp1 = int(input("Insérez votre première température"))
 ask_temp2 = int(input("Insérez votre deuxième température"))
 ask_temp3 = int(input("Insérez votre troisième température"))
 
-if ask_temp1 >= ask_temp2 and ask_temp1 >= ask_temp3 :
-    print("La température 1 est la plus élevée.")
-elif ask_temp2 >= ask_temp1 and ask_temp2 >= ask_temp3 :
-    print("La température 2 est la plus élevée. ")
-else :
-    print("La température 3 est la plus élevée")
+higher_temp = ask_temp1
+
+if ask_temp2 > higher_temp :
+    higher_temp = ask_temp2
+
+if ask_temp3 > higher_temp :
+    higher_temp = ask_temp3
+
+print("La température la plus élevée est ", higher_temp, " °C")
 
 #Partie 2
 #Exo3
