@@ -30,7 +30,7 @@ print("La température la plus élevée est ", higher_temp, " °C")
 #%%
 ask_temp = float(input("Quel est la température ? "))
 
-if ask_temp <= 0 :
+if ask_temp < 0 :
     print("Il gel ")
 
 elif ask_temp <= 25 :
