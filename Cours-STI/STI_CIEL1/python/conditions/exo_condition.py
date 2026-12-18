@@ -71,10 +71,13 @@ temp_room = int(input("Température de la salle : "))
 
 if temp_room >= 19 and temp_room <= 24 and humid_room >= 40 and humid_room <= 60 :
     print("Salle confortable")
+
 elif temp_room < 19 or temp_room > 24 :
     print("Il y a un problème avec la température")
+
 elif humid_room < 40 or humid_room > 60 :
     print("Il y a un problème avec l'humidité")
+    
 else : 
     print("Il y a un problème à la fois avec l'humidité et avec la température")
 
@@ -83,8 +86,10 @@ else :
 # %%
 ask_yr = int(input("Insérez l'année : "))
 
-if ask_yr % 400 == 0 :
+if (ask_yr % 4 == 0 and not ask_yr % 100 == 0) or ask_yr % 400 == 0 :
     print("Année bissextile")
 
 else :
     print("Votre année n'est pas bissextile") 
+
+# %%
